@@ -11,3 +11,4 @@ Keyword(Hi SNU~!) 입력만으로, private data 보안 취약
 ## 프로젝트 목표
 개인화 서비스와 보안 강화를 위하여, 디바이스 내에서의 Speaker Verification Model 개발
 사용자 Keyword 음성의 MFCC(Mel-frequency cepstral coefficient) 데이터 기반 모델 학습
+![](https://github.com/donghoroh/ARIntelligence/blob/master/res/final_project_objective.png)
