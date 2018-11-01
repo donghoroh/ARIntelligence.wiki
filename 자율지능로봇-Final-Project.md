@@ -10,6 +10,4 @@
 개인정보, 쇼핑, 금융 등의 서비스 확대를 위한 개인화 필요
 ## 프로젝트 목표
 개인화 서비스와 보안 강화를 위하여, 디바이스 내에서의 Speaker Verification Model 개발
-사용자 기동어 음성의 MFCC(Mel-frequency cepstral coefficient) 데이터 기반 모델 학습 
-
-# 3. Project Objective
+사용자 기동어 음성의 MFCC(Mel-frequency cepstral coefficient) 데이터 기반 모델 학습
